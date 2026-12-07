@@ -1,0 +1,21 @@
+# Local records and uploaded research material
+/data/*
+!/data/.gitkeep
+!/data/settings.example.json
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
+
+# Local environment and exported backups
+.env
+.env.*
+投稿台备份_*.json
+*.sqlite3
